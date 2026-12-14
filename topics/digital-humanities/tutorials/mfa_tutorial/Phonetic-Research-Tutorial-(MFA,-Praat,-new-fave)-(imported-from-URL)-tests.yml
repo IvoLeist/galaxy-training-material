@@ -1,0 +1,27 @@
+- doc: Test outline for Phonetic-Research-Tutorial-(MFA,-Praat,-new-fave)-(imported-from-URL)
+  job:
+    Transcription (TextGrid):
+      class: File
+      path: test-data/Transcription (TextGrid).textgrid
+      filetype: textgrid
+    Audio file (WAV):
+      class: File
+      path: test-data/Audio file (WAV).wav
+      filetype: wav
+  outputs:
+    dictionary of generated pronunciations for OOVs:
+      path: test-data/dictionary of generated pronunciations for OOVs.mfa.dict
+    Updated dictionary including OOVs:
+      path: test-data/Updated dictionary including OOVs.mfa.dict
+    Archive of aligned TextGrid:
+      path: test-data/Archive of aligned TextGrid.mfa_textgrids.zip
+    Reviewed alignments:
+      element_tests:
+        single_speaker_utterance.TextGrid:
+          elements:
+            input_transcript_single_speaker_utterance_galaxy_hid_11:
+              path: test-data/Reviewed alignments_input_transcript_single_speaker_utterance_galaxy_hid_11.textgrid
+    Aligned TextGrid:
+      element_tests:
+        single_speaker_utterance.TextGrid:
+          path: test-data/Aligned TextGrid_single_speaker_utterance.TextGrid.textgrid

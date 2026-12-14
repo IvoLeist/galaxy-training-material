@@ -1,0 +1,178 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0.0
+xmax = 58.513
+tiers? <exists>
+size = 1
+item []:
+    item[1]:
+        class = "IntervalTier"
+        name = "default"
+        xmin = 0.0
+        xmax = 58.513
+        intervals: size = 41
+        intervals [1]
+            xmin = 0.0
+            xmax = 0.36
+            text = ""
+        intervals [2]
+            xmin = 0.36
+            xmax = 3.49
+            text = "the fox and the grapes by jean de la fontaine"
+        intervals [3]
+            xmin = 3.49
+            xmax = 3.59
+            text = ""
+        intervals [4]
+            xmin = 3.59
+            xmax = 5.52
+            text = "this is a librivox recording"
+        intervals [5]
+            xmin = 5.52
+            xmax = 5.85
+            text = ""
+        intervals [6]
+            xmin = 5.85
+            xmax = 8.73
+            text = "all librivox recordings are in the public domain"
+        intervals [7]
+            xmin = 8.73
+            xmax = 9.05
+            text = ""
+        intervals [8]
+            xmin = 9.05
+            xmax = 11.55
+            text = "for more information or to volunteer"
+        intervals [9]
+            xmin = 11.55
+            xmax = 11.88
+            text = ""
+        intervals [10]
+            xmin = 11.88
+            xmax = 14.14
+            text = "please visit librivox dot org"
+        intervals [11]
+            xmin = 14.14
+            xmax = 14.735
+            text = ""
+        intervals [12]
+            xmin = 14.735
+            xmax = 16.705
+            text = "the fox and the grapes"
+        intervals [13]
+            xmin = 16.705
+            xmax = 16.96
+            text = ""
+        intervals [14]
+            xmin = 16.96
+            xmax = 18.52
+            text = "by jean de la fontaine"
+        intervals [15]
+            xmin = 18.52
+            xmax = 19.06
+            text = ""
+        intervals [16]
+            xmin = 19.06
+            xmax = 21.795
+            text = "rosie and ripe and ready to box"
+        intervals [17]
+            xmin = 21.795
+            xmax = 21.94
+            text = ""
+        intervals [18]
+            xmin = 21.94
+            xmax = 23.365
+            text = "the grapes hang high"
+        intervals [19]
+            xmin = 23.365
+            xmax = 23.48
+            text = ""
+        intervals [20]
+            xmin = 23.48
+            xmax = 25.19
+            text = "or the hungry fox"
+        intervals [21]
+            xmin = 25.19
+            xmax = 25.665
+            text = ""
+        intervals [22]
+            xmin = 25.665
+            xmax = 28.873
+            text = "he pricks up his ears and his eye he cocks "
+        intervals [23]
+            xmin = 28.873
+            xmax = 29.32
+            text = ""
+        intervals [24]
+            xmin = 29.32
+            xmax = 31.514
+            text = "ripe and rosie yet so high"
+        intervals [25]
+            xmin = 31.514
+            xmax = 31.966
+            text = ""
+        intervals [26]
+            xmin = 31.966
+            xmax = 34.343
+            text = "he gazes at them with a greedy eye"
+        intervals [27]
+            xmin = 34.343
+            xmax = 34.602
+            text = ""
+        intervals [28]
+            xmin = 34.602
+            xmax = 37.617
+            text = "and knows he must eat and drink or die"
+        intervals [29]
+            xmin = 37.617
+            xmax = 37.897
+            text = ""
+        intervals [30]
+            xmin = 37.897
+            xmax = 40.634
+            text = "when the jump proves to be beyond his power"
+        intervals [31]
+            xmin = 40.634
+            xmax = 40.961
+            text = ""
+        intervals [32]
+            xmin = 40.961
+            xmax = 44.916
+            text = "who says the fox but the pigs devour fruit of that sort  "
+        intervals [33]
+            xmin = 44.916
+            xmax = 45.029
+            text = ""
+        intervals [34]
+            xmin = 45.029
+            xmax = 46.646
+            text = "those grapes are sour"
+        intervals [35]
+            xmin = 46.646
+            xmax = 46.977
+            text = ""
+        intervals [36]
+            xmin = 46.977
+            xmax = 49.553
+            text = "end of the fox and the grapes"
+        intervals [37]
+            xmin = 49.553
+            xmax = 50.066
+            text = ""
+        intervals [38]
+            xmin = 50.066
+            xmax = 50.956
+            text = "recording by"
+        intervals [39]
+            xmin = 50.956
+            xmax = 51.106
+            text = ""
+        intervals [40]
+            xmin = 51.106
+            xmax = 52.033
+            text = "logan mccamon"
+        intervals [41]
+            xmin = 52.033
+            xmax = 58.513
+            text = ""
